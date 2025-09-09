@@ -1,0 +1,8 @@
+{
+  "name": "Jharkhand Civic Issue Reporter",
+  "description": "A comprehensive system for citizens of Jharkhand to report civic issues and for government officials to track and resolve them efficiently, powered by AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
